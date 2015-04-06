@@ -7,15 +7,23 @@ If your property is located within the area shown in the picture, we will be hap
 **What does basic Concept rent include?**
 
 •	Announcement on real estate Portal 
+
 •	Commercial opening hours 7 days a week, 24 hours a day, 365 days a year including holidays 
+
 •	Presentation at the IVIMA of bail deposits 
+
 •	Network of own sales channels 
+
 •	Assessment of market income 
+
 •	Rental contract 
+
 •	International presence
 
 **Optional services**
 
 •	Strengthening of operation, studies of indebtedness and financial solvency 
+
 •	Debtors file search 
+
 •	Arbitration agreement of lease 
